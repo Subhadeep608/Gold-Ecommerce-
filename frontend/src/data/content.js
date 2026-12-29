@@ -26,7 +26,7 @@ export const bridalGallery = [
     { id: 'g1', title: 'The Temple Bride', image: '/images/gallery/g1.jpg', span: 'col-span-2 row-span-2' },
     { id: 'g2', title: 'Pearl Perfection', image: '/images/gallery/g2.jpg', span: '' },
     { id: 'g3', title: 'Floral Details', image: '/images/gallery/g3.jpg', span: '' },
-    { id: 'g4', title: 'Classic Gold', image: '/images/gallery/g4.jpg', span: '' },
+    { id: 'g4', title: 'Classic Gold', image: '/images/gallery/g4.webp', span: '' },
     { id: 'g5', title: 'Hand-set Stones', image: '/images/gallery/g5.jpg', span: '' },
     { id: 'g6', title: 'Royal Heirlooms', image: '/images/gallery/g6.jpg', span: 'col-span-2' },
     { id: 'g7', title: 'Modern Bridal', image: '/images/gallery/g7.jpg', span: 'col-span-2' },
@@ -49,9 +49,9 @@ export const benefits = [
 ];
 
 export const articles = [
-    { id: 'a1', slug: 'how-to-choose-your-engagement-ring', category: 'Buying Guide', title: 'How to choose the perfect engagement ring', excerpt: 'Cut, clarity, colour and carat explained in simple terms.', date: 'Dec 10, 2026', image: '/images/articles/a1.jpg' },
+    { id: 'a1', slug: 'how-to-choose-your-engagement-ring', category: 'Buying Guide', title: 'How to choose the perfect engagement ring', excerpt: 'Cut, clarity, colour and carat explained in simple terms.', date: 'Dec 10, 2026', image: '/images/articles/a1.webp' },
     { id: 'a2', slug: 'gold-purity-explained', category: 'Education', title: '22K vs 18K gold: which one is right for you?', excerpt: 'Understand purity, durability and value before you buy.', date: 'Nov 28, 2026', image: '/images/articles/a2.jpg' },
-    { id: 'a3', slug: 'caring-for-your-jewellery', category: 'Care Tips', title: 'Simple ways to keep your jewellery shining', excerpt: 'Storage and cleaning habits that protect your pieces.', date: 'Nov 15, 2026', image: '/images/articles/a3.jpg' },
+    { id: 'a3', slug: 'caring-for-your-jewellery', category: 'Care Tips', title: 'Simple ways to keep your jewellery shining', excerpt: 'Storage and cleaning habits that protect your pieces.', date: 'Nov 15, 2026', image: '/images/articles/a3.webp' },
 ];
 
 // Show only certifications your real business actually holds.

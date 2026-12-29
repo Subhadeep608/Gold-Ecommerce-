@@ -65,13 +65,6 @@ export default function Home() {
         <PromoBanners />
       </Reveal>
 
-      <ProductSection
-        title="Wedding Jewellery"
-        subtitle="Heirloom pieces for the big day"
-        tag="wedding"
-        viewAllPath="/products?occasion=wedding"
-        tinted
-      />
 
       <Reveal>
         <BridalGallery />
