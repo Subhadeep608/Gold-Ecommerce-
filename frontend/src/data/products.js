@@ -1,10 +1,11 @@
 const make = (n, name, category, metal, purity, price, originalPrice, extra = {}) => ({
-  id: `p${n}`, name, category, metal, purity, price, originalPrice,
-  image: `/images/products/p${n}.jpg`,
+  id: `p${n}`, name: name, category: category, metal: metal, purity: purity, price: price, originalPrice: originalPrice,
+  image: `/images/products/p${n}.avif`,
   diamond: null, occasions: [], collection: null, gifts: [], tags: [], badge: null,
   popularity: 50, createdAt: `2026-11-${String(n).padStart(2, '0')}`,
   ...extra,
 });
+
 
 
 
@@ -39,3 +40,6 @@ export const products = [
   make(24, 'Mens Gold Signet Ring', 'rings', 'gold', '22k', 45000, 48000, { occasions: ['festive'], collection: 'heritage-gold', gifts: ['him', 'birthday'] }),
   make(25, 'Platinum Charm Pendant', 'pendants', 'platinum', '950', 22000, 24000, { occasions: ['daily'], collection: 'minimal', gifts: ['her'], popularity: 55 }),
 ];
+
+// console.log(products);
+// console.log(JSON.stringify(products, null, 2));

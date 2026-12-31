@@ -6,9 +6,10 @@ import 'swiper/css/pagination';
 import Container from '../common/Container';
 import Button from '../common/Button';
 import SafeImage from '../common/SafeImage';
-import { heroSlides } from '../../data/banners';
+import { heroSlides } from '../../data/banners.js';
 
 export default function HeroBanner() {
+  
   return (
     <section aria-label="Featured promotions">
       <Swiper

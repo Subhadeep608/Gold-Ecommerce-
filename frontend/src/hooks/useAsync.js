@@ -4,8 +4,7 @@ export default function useAsync(asyncFn, deps = []) {
   const [state, setState] = useState({ data: null, loading: true, error: null });
 
   useEffect(() => {
-    let cancelled = false; // ignore results if the component unmounts first
-
+    let cancelled = false;
     setState((prev) => ({ ...prev, loading: true, error: null }));
 
     asyncFn()
@@ -13,6 +12,7 @@ export default function useAsync(asyncFn, deps = []) {
         if (!cancelled) setState({ data, loading: false, error: null });
       })
       .catch((error) => {
+        console.error(error);
         if (!cancelled) setState({ data: null, loading: false, error });
       });
 

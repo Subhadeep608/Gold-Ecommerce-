@@ -4,6 +4,7 @@ import Home from "../pages/Home/Home";
 import NotFound from "../pages/NotFound/NotFound";
 import Placeholder from "../pages/Placeholder/Placeholder";
 import Products from "../pages/Products/Products";
+import ProductDetails from '../pages/ProductDetails/ProductDetails';
 
 export default function AppRoutes() {
   return (
@@ -15,6 +16,7 @@ export default function AppRoutes() {
         <Route path="wishlist" element={<Placeholder title="Wishlist" />} />
         <Route path="login" element={<Placeholder title="Login" />} />
         <Route path="products" element={<Products />} />
+        <Route path="product/:id" element={<ProductDetails />} />
         
         <Route path=" product/:id " element={" Product Details "} />
         <Route path=" guides/:slug " element={" Jewellery Guide "} />
